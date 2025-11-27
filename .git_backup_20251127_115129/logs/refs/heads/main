@@ -1,0 +1,6 @@
+0000000000000000000000000000000000000000 e0fdc284919e22484bcb8441deb31ee5e0b09268 dasbu <dasbu@users.noreply.github.com> 1764187573 +0530	commit (initial): Initial import
+e0fdc284919e22484bcb8441deb31ee5e0b09268 e093ded7f334245e4edf63969e0eda765c51b076 dasbu <dasbu@users.noreply.github.com> 1764187777 +0530	commit (merge): Resolve merge conflict in README
+e093ded7f334245e4edf63969e0eda765c51b076 3f9a74e3e9bdc0407b3ecb96169077ed79b58cec dasbu <dasbu@users.noreply.github.com> 1764189287 +0530	commit: chore: polish README
+3f9a74e3e9bdc0407b3ecb96169077ed79b58cec 7560c1313172e2451efc36339b07ce2dff72910a dasbu <dasbu@users.noreply.github.com> 1764194214 +0530	commit: ci: add GitHub Actions workflow, k8s manifests, and smoke test
+7560c1313172e2451efc36339b07ce2dff72910a 06826bc05eb9462dd5f04847a932582aa6ef11f5 dasbu <dasbu@users.noreply.github.com> 1764194752 +0530	commit: chore(docker): use smaller non-root runtime image and skip tests during image build
+06826bc05eb9462dd5f04847a932582aa6ef11f5 3c0a3451819ba4cf30409c6e8c2694e80370b07c dasbu <dasbu@users.noreply.github.com> 1764195429 +0530	commit: docs: update README with CI/CD and deployment instructions
